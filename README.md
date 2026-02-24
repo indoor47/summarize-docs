@@ -53,6 +53,18 @@ pip install pypdf2
 
 ~$0.001 per document with Claude Haiku.
 
+## Full Toolkit
+
+This script is one of six in the [Claude Automation Toolkit](PURCHASE.md). The paid version ($19) adds:
+
+- AI Code Reviewer — security, performance, and test-focused reviews from the command line
+- Email Drafter — one-line description to polished email, five tones, six templates
+- Data Analyzer — plain-English questions about CSV/JSON files with interactive memory
+- Document Chat — load a codebase or folder and ask questions about it
+- Batch Processor — run any prompt against hundreds of inputs in parallel
+
+**[Buy the full toolkit →](PURCHASE.md)**
+
 ## License
 
 MIT
